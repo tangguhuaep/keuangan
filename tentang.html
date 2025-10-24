@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Sistem</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            margin: 0; 
+            font-family: 'Poppins', sans-serif; 
+            background-color: #f5f8fb; 
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1976d2, #42a5f5);
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+
+        nav {
+            background-color: #1565c0;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            position: relative;
+            transition: 0.3s;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -3px;
+            width: 0;
+            height: 2px;
+            background: #ffeb3b;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffeb3b;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .content {
+            max-width: 850px;
+            margin: 60px auto;
+            background: white;
+            border-radius: 12px;
+            padding: 45px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            line-height: 1.8;
+            animation: fadeIn 0.6s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 { 
+            color: #1565c0; 
+            border-left: 5px solid #42a5f5;
+            padding-left: 10px;
+        }
+
+        h3 { 
+            margin-top: 30px;
+            color: #1976d2;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            background: #e3f2fd;
+            padding: 10px 15px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        ul li:hover {
+            background: #bbdefb;
+            transform: translateX(5px);
+        }
+
+        p {
+            font-size: 15px; 
+            margin-top: 12px;
+        }
+    </style>
+</head>
+<body>
+    <header>Tentang Sistem Keuangan</header>
+
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="transaksi.html">Transaksi</a>
+        <a href="laporan.html">Laporan</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <div class="content">
+        <h2>Sistem Informasi Manajemen Keuangan</h2>
+        <p>
+            Sistem ini dirancang untuk membantu perusahaan dalam mencatat, mengelola, dan memantau aktivitas keuangan dengan lebih efisien.
+            Dengan antarmuka sederhana dan mudah digunakan, pengguna dapat memantau pemasukan, pengeluaran, dan laporan keuangan secara cepat.
+        </p>
+
+        <h3>Visi & Misi</h3>
+        <ul>
+            <li>Meningkatkan efisiensi pengelolaan keuangan perusahaan.</li>
+            <li>Menyediakan informasi keuangan yang akurat dan real-time.</li>
+            <li>Mendukung pengambilan keputusan berbasis data.</li>
+        </ul>
+
+        <p style="margin-top:25px; font-style: italic; color:#555;">
+            Versi 1.0 — Dibuat untuk keperluan pembelajaran dan tugas proyek web dasar.
+        </p>
+    </div>
+</body>
+</html>
